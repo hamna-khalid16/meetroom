@@ -8,7 +8,7 @@ A workspace reservation system built with the MERN stack. Users book conference 
 
 - Frontend: https://meetroom-seven.vercel.app/
 - Backend API: https://meetroom-api.vercel.app
-- GitHub: https://github.com/hamna-khalid16/meetroom
+- GitHub: https://github.com/hamna-khalid16/meetroom 
 ## Tech Stack
 
 React (Vite), React Router, Axios, Bootstrap 5, Node.js, Express.js, MongoDB Atlas (Mongoose), JWT, bcryptjs. Hosted free on Vercel (frontend and backend) with MongoDB Atlas M0.
